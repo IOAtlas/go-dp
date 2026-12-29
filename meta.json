@@ -1,170 +1,170 @@
 [
   {
-    "name": "Simple Factory",
-    "name_zh": "简单工厂模式",
+    "name": "Abstract Factory",
+    "name_zh": "抽象工厂模式",
     "category": "Creational Patterns",
     "category_zh": "创建型模式",
-    "path": "00_simple_factory"
-  },
-  {
-    "name": "Facade",
-    "name_zh": "外观模式",
-    "category": "Structural Patterns",
-    "category_zh": "结构型模式",
-    "path": "01_facade"
+    "path": "abstract_factory"
   },
   {
     "name": "Adapter",
     "name_zh": "适配器模式",
     "category": "Structural Patterns",
     "category_zh": "结构型模式",
-    "path": "02_adapter"
-  },
-  {
-    "name": "Singleton",
-    "name_zh": "单例模式",
-    "category": "Creational Patterns",
-    "category_zh": "创建型模式",
-    "path": "03_singleton"
-  },
-  {
-    "name": "Factory Method",
-    "name_zh": "工厂方法模式",
-    "category": "Creational Patterns",
-    "category_zh": "创建型模式",
-    "path": "04_factory_method"
-  },
-  {
-    "name": "Abstract Factory",
-    "name_zh": "抽象工厂模式",
-    "category": "Creational Patterns",
-    "category_zh": "创建型模式",
-    "path": "05_abstract_factory"
-  },
-  {
-    "name": "Builder",
-    "name_zh": "生成器模式",
-    "category": "Creational Patterns",
-    "category_zh": "创建型模式",
-    "path": "06_builder"
-  },
-  {
-    "name": "Prototype",
-    "name_zh": "原型模式",
-    "category": "Creational Patterns",
-    "category_zh": "创建型模式",
-    "path": "07_prototype"
-  },
-  {
-    "name": "Mediator",
-    "name_zh": "中介者模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "08_mediator"
-  },
-  {
-    "name": "Proxy",
-    "name_zh": "代理模式",
-    "category": "Structural Patterns",
-    "category_zh": "结构型模式",
-    "path": "09_proxy"
-  },
-  {
-    "name": "Observer",
-    "name_zh": "观察者模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "10_observer"
-  },
-  {
-    "name": "Command",
-    "name_zh": "命令模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "11_command"
-  },
-  {
-    "name": "Iterator",
-    "name_zh": "迭代器模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "12_iterator"
-  },
-  {
-    "name": "Composite",
-    "name_zh": "组合模式",
-    "category": "Structural Patterns",
-    "category_zh": "结构型模式",
-    "path": "13_composite"
-  },
-  {
-    "name": "Template Method",
-    "name_zh": "模板方法模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "14_template_method"
-  },
-  {
-    "name": "Strategy",
-    "name_zh": "策略模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "15_strategy"
-  },
-  {
-    "name": "State",
-    "name_zh": "状态模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "16_state"
-  },
-  {
-    "name": "Memento",
-    "name_zh": "备忘录模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "17_memento"
-  },
-  {
-    "name": "Flyweight",
-    "name_zh": "享元模式",
-    "category": "Structural Patterns",
-    "category_zh": "结构型模式",
-    "path": "18_flyweight"
-  },
-  {
-    "name": "Interpreter",
-    "name_zh": "解释器模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "19_interpreter"
-  },
-  {
-    "name": "Decorator",
-    "name_zh": "装饰模式",
-    "category": "Structural Patterns",
-    "category_zh": "结构型模式",
-    "path": "20_decorator"
-  },
-  {
-    "name": "Chain of Responsibility",
-    "name_zh": "职责链模式",
-    "category": "Behavioral Patterns",
-    "category_zh": "行为型模式",
-    "path": "21_chain_of_responsibility"
+    "path": "adapter"
   },
   {
     "name": "Bridge",
     "name_zh": "桥接模式",
     "category": "Structural Patterns",
     "category_zh": "结构型模式",
-    "path": "22_bridge"
+    "path": "bridge"
+  },
+  {
+    "name": "Builder",
+    "name_zh": "生成器模式",
+    "category": "Creational Patterns",
+    "category_zh": "创建型模式",
+    "path": "builder"
+  },
+  {
+    "name": "Chain of Responsibility",
+    "name_zh": "职责链模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "chain_of_responsibility"
+  },
+  {
+    "name": "Command",
+    "name_zh": "命令模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "command"
+  },
+  {
+    "name": "Composite",
+    "name_zh": "组合模式",
+    "category": "Structural Patterns",
+    "category_zh": "结构型模式",
+    "path": "composite"
+  },
+  {
+    "name": "Decorator",
+    "name_zh": "装饰模式",
+    "category": "Structural Patterns",
+    "category_zh": "结构型模式",
+    "path": "decorator"
+  },
+  {
+    "name": "Facade",
+    "name_zh": "外观模式",
+    "category": "Structural Patterns",
+    "category_zh": "结构型模式",
+    "path": "facade"
+  },
+  {
+    "name": "Factory Method",
+    "name_zh": "工厂方法模式",
+    "category": "Creational Patterns",
+    "category_zh": "创建型模式",
+    "path": "factory_method"
+  },
+  {
+    "name": "Flyweight",
+    "name_zh": "享元模式",
+    "category": "Structural Patterns",
+    "category_zh": "结构型模式",
+    "path": "flyweight"
+  },
+  {
+    "name": "Interpreter",
+    "name_zh": "解释器模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "interpreter"
+  },
+  {
+    "name": "Iterator",
+    "name_zh": "迭代器模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "iterator"
+  },
+  {
+    "name": "Mediator",
+    "name_zh": "中介者模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "mediator"
+  },
+  {
+    "name": "Memento",
+    "name_zh": "备忘录模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "memento"
+  },
+  {
+    "name": "Observer",
+    "name_zh": "观察者模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "observer"
+  },
+  {
+    "name": "Prototype",
+    "name_zh": "原型模式",
+    "category": "Creational Patterns",
+    "category_zh": "创建型模式",
+    "path": "prototype"
+  },
+  {
+    "name": "Proxy",
+    "name_zh": "代理模式",
+    "category": "Structural Patterns",
+    "category_zh": "结构型模式",
+    "path": "proxy"
+  },
+  {
+    "name": "Simple Factory",
+    "name_zh": "简单工厂模式",
+    "category": "Creational Patterns",
+    "category_zh": "创建型模式",
+    "path": "simple_factory"
+  },
+  {
+    "name": "Singleton",
+    "name_zh": "单例模式",
+    "category": "Creational Patterns",
+    "category_zh": "创建型模式",
+    "path": "singleton"
+  },
+  {
+    "name": "State",
+    "name_zh": "状态模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "state"
+  },
+  {
+    "name": "Strategy",
+    "name_zh": "策略模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "strategy"
+  },
+  {
+    "name": "Template Method",
+    "name_zh": "模板方法模式",
+    "category": "Behavioral Patterns",
+    "category_zh": "行为型模式",
+    "path": "template_method"
   },
   {
     "name": "Visitor",
     "name_zh": "访问者模式",
     "category": "Behavioral Patterns",
     "category_zh": "行为型模式",
-    "path": "23_visitor"
+    "path": "visitor"
   }
 ]

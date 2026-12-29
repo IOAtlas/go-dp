@@ -70,9 +70,11 @@ func generate(root string) error {
 			continue
 		}
 		p, err := readPattern(filepath.Join(root, name, "meta.json"))
-		numbered, _ := filepath.Match("[0-9][0-9]_*", name)
-		if os.IsNotExist(err) && !numbered {
-			continue
+		if os.IsNotExist(err) {
+			// 模式目录包含 README.md，缺少元数据时应报错。
+			if _, statErr := os.Stat(filepath.Join(root, name, "README.md")); os.IsNotExist(statErr) {
+				continue
+			}
 		}
 		if err != nil {
 			return err
