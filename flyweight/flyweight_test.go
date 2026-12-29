@@ -2,7 +2,7 @@ package flyweight
 
 import "testing"
 
-func ExampleFlyweight() {
+func ExampleNewImageViewer() {
 	viewer := NewImageViewer("image1.png")
 	viewer.Display()
 	// Output:

@@ -7,11 +7,25 @@
     "path": "abstract_factory"
   },
   {
+    "name": "Accept Interfaces, Return Structs",
+    "name_zh": "接收接口，返回结构体",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "accept_interfaces_return_structs"
+  },
+  {
     "name": "Adapter",
     "name_zh": "适配器模式",
     "category": "Structural Patterns",
     "category_zh": "结构型模式",
     "path": "adapter"
+  },
+  {
+    "name": "Bounded Parallelism",
+    "name_zh": "有界并行模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "bounded_parallelism"
   },
   {
     "name": "Bridge",
@@ -21,11 +35,25 @@
     "path": "bridge"
   },
   {
+    "name": "Bridge Channel",
+    "name_zh": "通道桥接模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "bridge_channel"
+  },
+  {
     "name": "Builder",
     "name_zh": "生成器模式",
     "category": "Creational Patterns",
     "category_zh": "创建型模式",
     "path": "builder"
+  },
+  {
+    "name": "Cancellation",
+    "name_zh": "取消模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "cancellation"
   },
   {
     "name": "Chain of Responsibility",
@@ -42,6 +70,13 @@
     "path": "command"
   },
   {
+    "name": "Compile-Time Interface Check",
+    "name_zh": "编译期接口检查",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "compile_time_interface_check"
+  },
+  {
     "name": "Composite",
     "name_zh": "组合模式",
     "category": "Structural Patterns",
@@ -49,11 +84,60 @@
     "path": "composite"
   },
   {
+    "name": "Context Propagation",
+    "name_zh": "上下文传递",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "context_propagation"
+  },
+  {
+    "name": "Custom Error Types",
+    "name_zh": "自定义错误类型",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "custom_error_types"
+  },
+  {
     "name": "Decorator",
     "name_zh": "装饰模式",
     "category": "Structural Patterns",
     "category_zh": "结构型模式",
     "path": "decorator"
+  },
+  {
+    "name": "Defer Cleanup",
+    "name_zh": "延迟资源清理",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "defer_cleanup"
+  },
+  {
+    "name": "Dependency Injection",
+    "name_zh": "依赖注入",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "dependency_injection"
+  },
+  {
+    "name": "Embedding",
+    "name_zh": "结构体嵌入",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "embedding"
+  },
+  {
+    "name": "ErrGroup",
+    "name_zh": "并发任务组与错误处理",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "errgroup"
+  },
+  {
+    "name": "Error Wrapping",
+    "name_zh": "错误包装",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "error_wrapping"
   },
   {
     "name": "Facade",
@@ -70,11 +154,81 @@
     "path": "factory_method"
   },
   {
+    "name": "Fan-In",
+    "name_zh": "扇入模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "fan_in"
+  },
+  {
+    "name": "Fan-Out",
+    "name_zh": "扇出模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "fan_out"
+  },
+  {
     "name": "Flyweight",
     "name_zh": "享元模式",
     "category": "Structural Patterns",
     "category_zh": "结构型模式",
     "path": "flyweight"
+  },
+  {
+    "name": "Functional Adapter",
+    "name_zh": "函数适配器",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "functional_adapter"
+  },
+  {
+    "name": "Functional Options",
+    "name_zh": "函数式选项模式",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "functional_options"
+  },
+  {
+    "name": "Future / Promise",
+    "name_zh": "异步结果模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "future_promise"
+  },
+  {
+    "name": "Generator",
+    "name_zh": "数据生成器模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "generator"
+  },
+  {
+    "name": "Generic Constraints",
+    "name_zh": "泛型约束",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "generic_constraints"
+  },
+  {
+    "name": "Graceful Shutdown",
+    "name_zh": "优雅关闭模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "graceful_shutdown"
+  },
+  {
+    "name": "Heartbeat",
+    "name_zh": "心跳模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "heartbeat"
+  },
+  {
+    "name": "Interface Segregation",
+    "name_zh": "接口隔离",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "interface_segregation"
   },
   {
     "name": "Interpreter",
@@ -91,6 +245,13 @@
     "path": "iterator"
   },
   {
+    "name": "Lazy Initialization",
+    "name_zh": "延迟初始化",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "lazy_initialization"
+  },
+  {
     "name": "Mediator",
     "name_zh": "中介者模式",
     "category": "Behavioral Patterns",
@@ -105,11 +266,46 @@
     "path": "memento"
   },
   {
+    "name": "Middleware",
+    "name_zh": "中间件模式",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "middleware"
+  },
+  {
+    "name": "Object Pool",
+    "name_zh": "对象池模式",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "object_pool"
+  },
+  {
     "name": "Observer",
     "name_zh": "观察者模式",
     "category": "Behavioral Patterns",
     "category_zh": "行为型模式",
     "path": "observer"
+  },
+  {
+    "name": "Or-Channel",
+    "name_zh": "通道合并等待模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "or_channel"
+  },
+  {
+    "name": "Or-Done Channel",
+    "name_zh": "通道取消模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "or_done_channel"
+  },
+  {
+    "name": "Pipeline",
+    "name_zh": "流水线模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "pipeline"
   },
   {
     "name": "Prototype",
@@ -126,11 +322,46 @@
     "path": "proxy"
   },
   {
+    "name": "Pub/Sub",
+    "name_zh": "发布订阅模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "pub_sub"
+  },
+  {
+    "name": "Rate Limiting",
+    "name_zh": "限流模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "rate_limiting"
+  },
+  {
+    "name": "Semaphore",
+    "name_zh": "信号量模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "semaphore"
+  },
+  {
+    "name": "Sentinel Errors",
+    "name_zh": "哨兵错误",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "sentinel_errors"
+  },
+  {
     "name": "Simple Factory",
     "name_zh": "简单工厂模式",
     "category": "Creational Patterns",
     "category_zh": "创建型模式",
     "path": "simple_factory"
+  },
+  {
+    "name": "Singleflight",
+    "name_zh": "重复请求合并",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "singleflight"
   },
   {
     "name": "Singleton",
@@ -154,6 +385,20 @@
     "path": "strategy"
   },
   {
+    "name": "Table-Driven Tests",
+    "name_zh": "表驱动测试",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "table_driven_tests"
+  },
+  {
+    "name": "Tee Channel",
+    "name_zh": "通道复制模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "tee_channel"
+  },
+  {
     "name": "Template Method",
     "name_zh": "模板方法模式",
     "category": "Behavioral Patterns",
@@ -161,10 +406,45 @@
     "path": "template_method"
   },
   {
+    "name": "Timeout",
+    "name_zh": "超时模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "timeout"
+  },
+  {
+    "name": "Type Assertion",
+    "name_zh": "类型断言",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "type_assertion"
+  },
+  {
+    "name": "Type Switch",
+    "name_zh": "类型分支",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "type_switch"
+  },
+  {
     "name": "Visitor",
     "name_zh": "访问者模式",
     "category": "Behavioral Patterns",
     "category_zh": "行为型模式",
     "path": "visitor"
+  },
+  {
+    "name": "Worker Pool",
+    "name_zh": "工作池模式",
+    "category": "Concurrency Patterns",
+    "category_zh": "并发模式",
+    "path": "worker_pool"
+  },
+  {
+    "name": "Zero Value",
+    "name_zh": "零值可用设计",
+    "category": "Go Idioms",
+    "category_zh": "Go 惯用法",
+    "path": "zero_value"
   }
 ]

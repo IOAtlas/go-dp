@@ -1,0 +1,43 @@
+package functionaloptions
+
+import (
+	"errors"
+	"time"
+)
+
+type Client struct {
+	Timeout time.Duration
+	Retries int
+}
+
+type Option func(*Client) error
+
+func WithTimeout(d time.Duration) Option {
+	return func(c *Client) error {
+		if d <= 0 {
+			return errors.New("timeout must be positive")
+		}
+		c.Timeout = d
+		return nil
+	}
+}
+
+func WithRetries(n int) Option {
+	return func(c *Client) error {
+		if n < 0 {
+			return errors.New("negative retry count")
+		}
+		c.Retries = n
+		return nil
+	}
+}
+
+func NewClient(options ...Option) (*Client, error) {
+	c := &Client{Timeout: 5 * time.Second}
+	for _, option := range options {
+		if err := option(c); err != nil {
+			return nil, err
+		}
+	}
+	return c, nil
+}
